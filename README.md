@@ -10,6 +10,7 @@
 <p align="center">Project contact · Junhao Yan · <a href="mailto:yanjunhao@whut.edu.cn">yanjunhao@whut.edu.cn</a></p>
 <p align="center">
   <a href="https://yan391.github.io/EventWorld/">Project website</a> &nbsp;·&nbsp;
+  <a href="https://arxiv.org/abs/2612.03691">Paper (arXiv)</a> &nbsp;·&nbsp;
   <a href="#driving-previews">Driving demos</a> &nbsp;·&nbsp;
   <a href="#method">Method</a> &nbsp;·&nbsp;
   <a href="#results">Results</a> &nbsp;·&nbsp;
