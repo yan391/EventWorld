@@ -91,42 +91,42 @@ nav a:hover, .site-footer a:hover { color: var(--accent); text-decoration: under
 .author-contact:hover { text-decoration-color: currentColor; }
 .action { display: inline-flex; align-items: center; justify-content: center; gap: .48rem; min-height: 2.9rem; padding: .57rem 1.05rem; border-radius: .8rem; border: 1px solid transparent; text-decoration: none; font-size: .91rem; font-weight: 650; transition: background .18s, color .18s, border-color .18s; }
 
-.hero-actions, .hero-action-group, .hero-media-links {
+.hero-actions {
   display: flex;
   flex-wrap: wrap;
-  align-items: center;
   justify-content: center;
+  gap: .5rem;
+  margin-top: clamp(1.15rem, 2.5vw, 1.85rem);
 }
-.hero-actions { gap: .55rem .9rem; margin-top: clamp(1.15rem, 2.5vw, 1.85rem); }
-.hero-action-group, .hero-media-links { gap: .5rem; }
 .hero-actions .action {
   min-height: 2.75rem;
-  padding: .55rem .9rem;
-  border-radius: 999px;
+  padding: .55rem 1.05rem;
+  border: 1px solid #cbdad5;
+  border-radius: .65rem;
+  background: #fbfdfc;
+  color: var(--ink);
   line-height: 1.2;
   white-space: nowrap;
+  transition: background .18s ease, border-color .18s ease, box-shadow .18s ease, transform .18s ease;
 }
-.hero-actions .paper-action {
-  background: #23574f;
-  color: var(--white);
-  box-shadow: 0 2px 4px #12282e1a;
+.hero-actions .demo-action { background: #eaf4f0; color: #24544b; }
+.hero-actions .action:is(:hover, :focus-visible) {
+  border-color: #86aaa1;
+  background: #e3f1eb;
 }
-.hero-actions .paper-action:hover { background: #19443e; }
-.paper-source { color: #e2f1eb; font-size: .8rem; font-weight: 500; }
-.resource-arrow { color: #32645f; font-size: .85rem; }
-.paper-action .resource-arrow { color: var(--mint); }
-.hero-actions .github-action {
-  border-color: #d3e1dd;
-  background: var(--white);
-  color: var(--ink);
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .hero-actions .action:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 9px #12282e18;
+  }
+  .hero-actions .action:active {
+    transform: translateY(0);
+    box-shadow: none;
+  }
 }
-.hero-actions .github-action:hover { background: #edf5f2; color: #23574f; }
-.hero-media-links .action { background: #edf4f2; color: #34564f; }
-.hero-media-links .action:hover { background: #dfeee9; color: #204740; }
-.hero-media-links .film-icon { border-block-width: .25rem; border-left-width: .38rem; }
 .quiet { border-color: #b6cdca; color: var(--navy); background: #fbfdfc; }
 .quiet:hover { background: var(--light); border-color: #84aba4; }
-.film-icon, .play span {
+.play span {
   width: 0;
   height: 0;
   border-block: .34rem solid transparent;
@@ -352,7 +352,6 @@ td:first-child, th:first-child { text-align: left; white-space: nowrap; }
   .abstract, .steps, .benchmark-intro { grid-template-columns: 1fr; gap: 1.05rem; }
   .hero-intro { margin-bottom: 1.45rem; }
   .hero-actions .action { padding-inline: .65rem; }
-  .hero-media-links { flex-basis: 100%; }
   .title-lead { font-size: clamp(3.25rem, 12.7vw, 4.95rem); }
   .title-detail { margin-top: .5rem; font-size: clamp(1.1rem, 4.6vw, 1.5rem); }
   .title-detail span { display: block; }
@@ -395,5 +394,5 @@ td:first-child, th:first-child { text-align: left; white-space: nowrap; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .action { transition: none; }
+  .action, .hero-actions .action { transition: none; }
 }
