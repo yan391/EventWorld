@@ -59,9 +59,9 @@ nav a:hover, .site-footer a:hover { color: var(--accent); text-decoration: under
   text-align: center;
 }
 .masthead {
-  padding: clamp(1.65rem, 3.6vw, 3.1rem) clamp(.9rem, 2.1vw, 2rem) clamp(1.45rem, 3vw, 2.35rem);
-  background: linear-gradient(110deg, #104850ef 0%, #173759ef 52%, #46375bf0 100%),
-              #14283e url("assets/film-poster.webp") center 55% / cover no-repeat;
+  padding: clamp(1.4rem, 2.7vw, 2.65rem) .8rem;
+  background: linear-gradient(90deg, #161a2130, #161a21ea 45%, #161a21ea 55%, #161a2130),
+              #161a21 url("assets/film-poster.webp") center 59% / max(100%, 52rem) 270% no-repeat;
   color: #f6faff;
   border-radius: 0 0 1rem 1rem;
 }
@@ -89,48 +89,18 @@ nav a:hover, .site-footer a:hover { color: var(--accent); text-decoration: under
 .author-role { font-style: italic; }
 .author-contact { text-decoration-color: #a5bfb9; text-underline-offset: .2em; }
 .author-contact:hover { text-decoration-color: currentColor; }
-.action { display: inline-flex; align-items: center; justify-content: center; gap: .48rem; min-height: 2.9rem; padding: .57rem 1.05rem; border-radius: .8rem; border: 1px solid transparent; text-decoration: none; font-size: .91rem; font-weight: 650; transition: background .18s, color .18s, border-color .18s; }
-
-.hero-actions {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: clamp(.45rem, 1vw, .75rem);
-  margin-top: clamp(1.1rem, 2.8vw, 1.85rem);
-}
-.hero-actions .action {
-  gap: .52rem;
-  min-height: 2.75rem;
-  padding: .58rem 1.05rem;
-  border-color: #ebf5ff54;
-  border-radius: 999px;
-  background: #ffffff1c;
-  color: var(--white);
-  line-height: 1.2;
-  white-space: nowrap;
-  box-shadow: inset 0 1px 0 #ffffff18;
-  transition: background .18s ease, border-color .18s ease, box-shadow .18s ease, transform .18s ease;
-}
+.code-icon { font: 600 .87rem var(--mono); color: var(--mint); }
+.hero-actions, .hero-action-group { display: flex; flex-wrap: wrap; justify-content: center; gap: .6rem; }
+.hero-actions { margin-top: clamp(1.15rem, 2.5vw, 1.85rem); }
 .hero-actions svg { display: block; flex: none; fill: currentColor; }
-.hero-actions .demo-action { border-color: #b4f2e1a6; background: #a2f4de30; }
-.hero-actions .action:is(:hover, :focus-visible) {
-  border-color: #eefaffb3;
-  background: #ffffff38;
-}
-.hero-actions .action:focus-visible { outline-color: #d0fff3; }
-@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
-  .hero-actions .action:hover {
-    transform: translateY(-2px);
-    box-shadow: inset 0 1px 0 #ffffff24, 0 5px 12px #0b17264d;
-  }
-  .hero-actions .action:active {
-    transform: translateY(0);
-    box-shadow: inset 0 1px 0 #ffffff18;
-  }
-}
+.action { display: inline-flex; align-items: center; justify-content: center; gap: .48rem; min-height: 2.9rem; padding: .57rem 1.05rem; border-radius: .8rem; border: 1px solid transparent; text-decoration: none; font-size: .91rem; font-weight: 650; transition: background .18s, color .18s, border-color .18s; }
+.primary { background: var(--navy); color: var(--white); }
+.primary:hover { background: var(--accent); }
 .quiet { border-color: #b6cdca; color: var(--navy); background: #fbfdfc; }
 .quiet:hover { background: var(--light); border-color: #84aba4; }
-.play span {
+.action.pending { border-color: var(--line); color: var(--muted); }
+.pending small { font-size: .875rem; font-weight: 400; }
+.film-icon, .play span {
   width: 0;
   height: 0;
   border-block: .34rem solid transparent;
@@ -355,7 +325,6 @@ td:first-child, th:first-child { text-align: left; white-space: nowrap; }
   nav a { font-size: .88rem; }
   .abstract, .steps, .benchmark-intro { grid-template-columns: 1fr; gap: 1.05rem; }
   .hero-intro { margin-bottom: 1.45rem; }
-  .hero-actions .action { padding-inline: .78rem; }
   .title-lead { font-size: clamp(3.25rem, 12.7vw, 4.95rem); }
   .title-detail { margin-top: .5rem; font-size: clamp(1.1rem, 4.6vw, 1.5rem); }
   .title-detail span { display: block; }
@@ -398,5 +367,5 @@ td:first-child, th:first-child { text-align: left; white-space: nowrap; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .action, .hero-actions .action { transition: none; }
+  .action { transition: none; }
 }
