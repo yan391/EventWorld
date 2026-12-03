@@ -9,13 +9,16 @@
 </p>
 <p align="center">Project contact · Junhao Yan · <a href="mailto:yanjunhao@whut.edu.cn">yanjunhao@whut.edu.cn</a></p>
 <p align="center">
-  <a href="https://yan391.github.io/EventWorld/">Project website</a> &nbsp;·&nbsp;
-  <a href="https://arxiv.org/abs/2612.03691">Paper (arXiv)</a> &nbsp;·&nbsp;
-  <a href="#driving-previews">Driving demos</a> &nbsp;·&nbsp;
-  <a href="#method">Method</a> &nbsp;·&nbsp;
-  <a href="#results">Results</a> &nbsp;·&nbsp;
-  <a href="#run-eventworld">Run EventWorld</a> &nbsp;·&nbsp;
-  <a href="#project-film">Film</a> &nbsp;·&nbsp;
+  <a href="https://arxiv.org/abs/2612.03691"><img src="https://img.shields.io/badge/Paper%20on%20arXiv-16233D?style=for-the-badge" alt="Paper (arXiv)"></a>
+  &nbsp;
+  <a href="https://yan391.github.io/EventWorld/"><img src="https://img.shields.io/badge/Project%20Website-32645F?style=for-the-badge" alt="Project website"></a>
+</p>
+<p align="center">
+  <a href="#driving-previews">Demo</a> &nbsp;·
+  <a href="#method">Method</a> &nbsp;·
+  <a href="#results">Results</a> &nbsp;·
+  <a href="#run-eventworld">Usage</a> &nbsp;·
+  <a href="#project-film">Film</a> &nbsp;·
   <a href="README.zh-CN.md">中文</a>
 </p>
 

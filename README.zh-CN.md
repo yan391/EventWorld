@@ -9,13 +9,16 @@
 </p>
 <p align="center">项目联系 · Junhao Yan · <a href="mailto:yanjunhao@whut.edu.cn">yanjunhao@whut.edu.cn</a></p>
 <p align="center">
-  <a href="https://yan391.github.io/EventWorld/">项目网站</a> &nbsp;·&nbsp;
-  <a href="https://arxiv.org/abs/2612.03691">论文（arXiv）</a> &nbsp;·&nbsp;
-  <a href="#驾驶演示">驾驶演示</a> &nbsp;·&nbsp;
-  <a href="#方法">方法</a> &nbsp;·&nbsp;
-  <a href="#实验结果">实验结果</a> &nbsp;·&nbsp;
-  <a href="#运行-eventworld">推理与测试</a> &nbsp;·&nbsp;
-  <a href="#项目视频">项目短片</a> &nbsp;·&nbsp;
+  <a href="https://arxiv.org/abs/2612.03691"><img src="https://img.shields.io/badge/Paper%20on%20arXiv-16233D?style=for-the-badge" alt="论文（arXiv）"></a>
+  &nbsp;
+  <a href="https://yan391.github.io/EventWorld/"><img src="https://img.shields.io/badge/Project%20Website-32645F?style=for-the-badge" alt="项目网站"></a>
+</p>
+<p align="center">
+  <a href="#驾驶演示">驾驶演示</a> &nbsp;·
+  <a href="#方法">方法</a> &nbsp;·
+  <a href="#实验结果">实验结果</a> &nbsp;·
+  <a href="#运行-eventworld">推理与测试</a> &nbsp;·
+  <a href="#项目视频">项目短片</a> &nbsp;·
   <a href="README.md">English</a>
 </p>
 
